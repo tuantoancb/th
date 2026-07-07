@@ -1,0 +1,5 @@
+{
+  "name": "Smart PDF OCR & AI Fixer",
+  "description": "Convert PDF to Markdown using Smart OCR and refine text using Gemini AI.",
+  "requestFramePermissions": []
+}
